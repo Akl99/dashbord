@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/castom.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+     <div id="loder">
+        <img src="assets/images/animated-svg-loading-icon-13.jpg" width="200" alt="">
+    </div>
+
+    <div class="main-wrapper">
+        <nav class="fixed-top">
+            <header class="header d-flex justify-content-between px-3 py-1">
+                <div class="right-header d-flex align-items-center gap-3">
+                    <div class="logo d-none d-md-block">
+                        <a href="/">لوحة تحكم المتجر</a>
+                    </div>
+
+                    <div class="px-3">
+                        <a href="#"> <i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+                    </div>
+
+                    <form action="">
+                        <input type="text" class="form-control d-none d-md-block" placeholder="اكتب اسم المنتج للبحث">
+                    </form>
+                </div>
+
+                <div class="left-header d-flex align-items-center gap-3 ">
+                    <div class="icons d-flex gap-3">
+                        <a href=""><i class="fa-regular fa-comment"></i></a>
+                         <div class="massages-container " id="massages-container">
+                            <i class="fa-regular fa-envelope  bell-5"></i>
+                            <ul class="massages-area text-center" id="massages-area">
+                                <div class="massages-header">
+                                    <h3>احدث الرسائل</h3>
+                                </div>
+                                <li class="d-flex  align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 item-left">
+                                        <img src="assets/images/imgavatar/avatar6.jpg"  alt="">
+                                        <h4>حسن هواري</h4>
+                                       
+                                    </div>
+
+                                      <i class="fa-regular fa-comment"></i>
+                                </li>
+                                <li class="d-flex  align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 item-left">
+                                        <img src="assets/images/imgavatar/avatar7.jpg"  alt="">
+                                        <h4>منذر حسن</h4>
+                                       
+                                    </div>
+
+                                      <i class="fa-regular fa-comment"></i>
+                                </li>
+                                <li class="d-flex  align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 item-left">
+                                        <img src="assets/images/imgavatar/avatar8.jpg"  alt="">
+                                        <h4>احمد اسامة</h4>
+                                       
+                                    </div>
+
+                                      <i class="fa-regular fa-comment"></i>
+                                </li>
+                                <li class="d-flex  align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 item-left">
+                                        <img src="assets/images/imgavatar/avatar9.jpg"  alt="">
+                                        <h4>امينة المصطفى</h4>
+                                       
+                                    </div>
+
+                                      <i class="fa-regular fa-comment"></i>
+                                </li>
+                                <li class="d-flex  align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 item-left">
+                                        <img src="assets/images/imgavatar/avatar10.jpg"  alt="">
+                                        <h4>عامر جميل</h4>
+                                       
+                                    </div>
+
+                                      <i class="fa-regular fa-comment"></i>
+                                </li>
+                                <li class="d-flex  align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 item-left">
+                                        <img src="assets/images/imgavatar/avatar5.jpg"  alt="">
+                                        <h4>ادهم هواري</h4>
+                                      
+                                    </div>
+
+                                      <i class="fa-regular fa-comment"></i>
+                                </li>
+                                
+                                <a class="btn btn-primary  w-100" href="">كافة الرسائل</a>
+
+                            </ul>
+                        </div>
+                        <a class="position-relative bell" href=""><i class="fa-regular fa-bell"></i></a>
+
+                    </div>
+                    <div class="avatar">
+                        <img src="assets/images/imgavatar/avatar.jpg" alt="">
+                    </div>
+
+                    <a  data-bs-toggle="offcanvas" href="#offcanvasExample"><i class="fa-solid fa-bars active-users"></i></a>
+
+                </div>
+            </header>
+        </nav>
+        <div class="sidebar" id="sidebar">
+            <div class="profile">
+                <img width="90px" src="assets/images/imgavatar/avatar.jpg" alt="">
+                <h3>احمد</h3>
+            </div>
+            <ul class="ul-sidebar">
+                <li class="mb-2 active">
+                    <i class="fa-solid fa-house-user fs-5"></i>
+                    <a class="m-r-10" href="/">الصفحة الرئيسية</a>
+                </li>
+                <li class="mb-2 ">
+                    <i class="fa-solid fa-box-archive fs-5"></i>
+                    <a href="" class="m-r-10">المنتجات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-clipboard-list fs-5"></i>
+                    <a class="m-r-10" href="">قائمة الطلبات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-users fs-5"></i>
+                    <a class="m-r-10" href="">العملاء</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-warehouse fs-5"></i>
+                    <a class="m-r-10" href="">المخزون</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-chart-line fs-5"></i>
+                    <a class="m-r-10" href="">التقارير</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-dollar-sign fs-5"></i>
+                    <a class="m-r-10" href="">العملات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-gear fs-5"></i>
+                    <a class="m-r-10" href="">الاعدادات</a>
+                </li>
+                <li class="mb-2">
+                       <i class="fa-solid fa-clipboard-user fs-5"></i>
+                    <a class="m-r-10" href="blog.html">المدونة</a>
+                </li>
+
+            </ul>
+        </div>
+        <div class="content p-3" id="content">
+            <div class="inner-content ">
+                <div class="container-fluid">
+
+                    <h4>المنتجات</h4>
+
+                    <div class="row">
+                        <div class="col ">
+                            <a href="#Modal" data-bs-toggle="modal">
+                                <button class="btn btn-primary my-3 ">إضافة منتج جديد</button>
+                            </a>
+                            <div class="card p-3 ">
+
+
+                                <table id="example" class="table  table-hover  table-bordered display">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">اسم المنتج</th>
+                                            <th scope="col">الحالة</th>
+                                            <th scope="col">السعر</th>
+                                            <th scope="col">عدد المبيعات</th>
+                                            <th scope="col">الصورة</th>
+
+                                            <th scope="col">العمليات</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td>ايفون pro 14</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>900$</td>
+                                            <td>400</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/2.jpg" alt="">
+                                            </td>
+
+
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">5</th>
+                                            <td>ريدمي</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-danger" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير متوفر
+                                            </td>
+                                            <td>180$</td>
+                                            <td>1000</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/4.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">2</th>
+                                            <td>لابتوب </td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-danger" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير متوفر
+                                            </td>
+                                            <td>520$</td>
+                                            <td>370</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/9.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">3</th>
+                                            <td>سامسونج s21</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>850$</td>
+                                            <td>600</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/Product-4-1.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">4</th>
+                                            <td>ساعة زكية</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>50$</td>
+                                            <td>1000</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/watches/market-watch-10-1.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">6</th>
+                                            <td>ساعة</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>300</td>
+                                            <td>30$</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/watches/market-watch-11.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">7</th>
+                                            <td>كومبيوتر</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>900$</td>
+                                            <td>80</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/cop.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td>ايفون pro 14</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+
+                                            </td>
+                                            <td>900$</td>
+                                            <td>400</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/2.jpg" alt="">
+                                            </td>
+
+
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">2</th>
+                                            <td>لابتوب </td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>520$</td>
+                                            <td>370</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/9.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">3</th>
+                                            <td>سامسونج s21</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>850$</td>
+                                            <td>600</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/Product-4-1.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">4</th>
+                                            <td>ساعة زكية</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>50$</td>
+                                            <td>1000</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/watches/market-watch-10-1.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">5</th>
+                                            <td>ريدمي</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-danger" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                غير متوفر
+                                            </td>
+                                            <td>180$</td>
+                                            <td>1000</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/4.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">6</th>
+                                            <td>ساعة</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>300</td>
+                                            <td>30$</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/watches/market-watch-11.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">7</th>
+                                            <td>كومبيوتر</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>900$</td>
+                                            <td>80</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/cop.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">1</th>
+                                            <td>ايفون pro 14</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>900$</td>
+                                            <td>400</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/2.jpg" alt="">
+                                            </td>
+
+
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">2</th>
+                                            <td>لابتوب </td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>520$</td>
+                                            <td>370</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/9.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th scope="row">3</th>
+                                            <td>سامسونج s21</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>850$</td>
+                                            <td>600</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/Product-4-1.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">4</th>
+                                            <td>ساعة زكية</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>50$</td>
+                                            <td>1000</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/watches/market-watch-10-1.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">5</th>
+                                            <td>ريدمي</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>180$</td>
+                                            <td>1000</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/4.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">6</th>
+                                            <td>ساعة</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>300</td>
+                                            <td>30$</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/watches/market-watch-11.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        </tr>
+                                        <tr>
+                                            <th scope="row">7</th>
+                                            <td>كومبيوتر</td>
+                                            <td>
+                                                <div style="width: 12px; height: 12px ;"
+                                                    class="spinner-grow text-success" role="status">
+                                                    <span class="visually-hidden">Loading...</span>
+                                                </div>
+                                                متوفر
+                                            </td>
+                                            <td>900$</td>
+                                            <td>80</td>
+                                            <td>
+                                                <img class="rounded-circle" width="50px"
+                                                    src="assets/images/products/cop.jpg" alt="">
+                                            </td>
+                                            <td class=" ">
+                                                <div class="dropdown">
+                                                    <button class="btn btn-warning btn-sm dropdown-toggle "
+                                                        type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        العمليات
+                                                    </button>
+                                                    <ulul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#delete">حذف</a></li>
+                                                        <li><a class="dropdown-item" href="#">تفاصيل</a></li>
+                                                        <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                href="#edit-student">تعديل</a></li>
+                                                        <li><a class="dropdown-item" href="#">إضافة فاتورة</a></li>
+                                                    </ulul>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- add prudact modal -->
+
+    <div class="modal fade" id="Modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">إضافة منتج حديد</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label">اسم المنتج</label>
+                                <input type="text" class="form-control" placeholder="الرجاء ادخل اسم المنتج"
+                                    aria-describedby="emailHelp">
+
+                            </div>
+                            <div class="mb-3 col">
+                                <label class="form-label">السعر</label>
+                                <input type="text" class="form-control" placeholder="الرجاء ادخل السعر"
+                                    aria-describedby="emailHelp">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label">العدد المتوفر</label>
+                                <input type="phon" class="form-control" placeholder="الرجاء ادخل العدد المتوفر"
+                                    aria-describedby="emailHelp">
+
+                            </div>
+                            <div class="mb-3 col">
+                                <label for="formFile" class="form-label">تحميل صورة المنتج </label>
+                                <input class="form-control" type="file" id="formFile">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label"> تفاصيل المنتج</label>
+                            <textarea name="" class="form-control" rows="3"></textarea>
+
+                        </div>
+
+
+
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+                    <button type="button" class="btn btn-primary">حفظ بيانات المنتج</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- modal edit-prudact -->
+    <div class="modal fade" id="edit-student" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel"> تعديل المنتج</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label">اسم المنتج</label>
+                                <input type="text" class="form-control" placeholder="الرجاء ادخل اسم المنتج"
+                                    value="	ايفون pro 14" aria-describedby="emailHelp">
+
+                            </div>
+                            <div class="mb-3 col">
+                                <label class="form-label">السعر</label>
+                                <input type="text" class="form-control" placeholder="الرجاء ادخل السعر" value="900$"
+                                    aria-describedby="emailHelp">
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="mb-3 col">
+                                <label class="form-label">العدد المتوفر</label>
+                                <input type="phon" class="form-control" placeholder="الرجاء ادخل العدد المتوفر"
+                                    value="200" aria-describedby="emailHelp">
+
+                            </div>
+                            <div class="mb-3 col">
+                                <label for="formFile" class="form-label">تحميل صورة المنتج </label>
+                                <input class="form-control" type="file" id="formFile">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label"> تفاصيل المنتج</label>
+                            <textarea name="" class="form-control" rows="3"></textarea>
+
+                        </div>
+
+
+
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+                    <button type="button" class="btn btn-primary">حفظ بيانات المنتج</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal delete -->
+    <div class="modal fade" id="delete" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel"> حذف المنتج</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="alert alert-danger">
+                            <p>هل انت متأكد من عملية حذف المنتج</p>
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">إغلاق</button>
+                            <button type="button" class="btn btn-primary"> حذف بيانات المنتج</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+       <!-- users omline list -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">المستخدمين المتصلين</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="alert alert-success">كافة المستخدميت النشطين</div>
+  
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar5.jpg" alt="">
+                    <h4>ايمن الاحمد</h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar1.jpg" alt="">
+                    <h4>علي الاحمد</h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar2.jpg" alt="">
+                    <h4>عبد الرحمن اليونس </h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar9.jpg" alt="">
+                    <h4> خالد العلي</h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar8.jpg" alt="">
+                    <h4> حسن منذر</h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar11.jpg" alt="">
+                    <h4> ادهم هواري</h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="itme-side-menu d-flex mb-3">
+                <div class="avatar-info position-relative">
+                    <div style="width: 12px; height: 12px ;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="w-25" src="assets/images/imgavatar/avatar12.jpg" alt="">
+                    <h4>اسامة عباس </h4>
+                </div>
+
+                <div class="contact-info ">
+                    <i class="fa-brands fa-square-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <script src="assets/js/datatables.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/bootstrap.js"></script>
+    <script src="assets/js/script.js"></script>
+        <script>
+        window.onload = function() {
+            setTimeout(function(){
+                 document.getElementById("loder").style.display = "none";
+            },2000);
+   
+};
+    </script>
+</body>
+
+</html>
